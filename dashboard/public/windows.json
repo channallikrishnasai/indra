@@ -1,0 +1,110 @@
+{
+ "shape": [
+  9,
+  13,
+  6,
+  32,
+  36
+ ],
+ "windows": [
+  {
+   "id": "2021-06-02",
+   "title": "Monsoon onset over Kerala",
+   "desc": "Southwest monsoon arrives on India's southern tip",
+   "date": "2021-06-02",
+   "doy": 152,
+   "doy_sincos": [
+    0.5012418134457758,
+    -0.865307254363206
+   ]
+  },
+  {
+   "id": "2021-05-14",
+   "title": "Cyclone Tauktae",
+   "desc": "Extremely severe cyclone tracking up the Arabian Sea coast",
+   "date": "2021-05-14",
+   "doy": 133,
+   "doy_sincos": [
+    0.7526668275320085,
+    -0.6584015846980488
+   ]
+  },
+  {
+   "id": "2021-05-23",
+   "title": "Cyclone Yaas",
+   "desc": "Very severe cyclone heading for Odisha / West Bengal",
+   "date": "2021-05-23",
+   "doy": 142,
+   "doy_sincos": [
+    0.6420547132365637,
+    -0.766658819300159
+   ]
+  },
+  {
+   "id": "2019-05-01",
+   "title": "Cyclone Fani",
+   "desc": "Extremely severe cyclone approaching Odisha",
+   "date": "2019-05-01",
+   "doy": 120,
+   "doy_sincos": [
+    0.8800122039735357,
+    -0.47495107206704995
+   ]
+  },
+  {
+   "id": "2019-06-01",
+   "title": "North India heatwave",
+   "desc": "Peak pre-monsoon heat over Rajasthan and the plains",
+   "date": "2019-06-01",
+   "doy": 151,
+   "doy_sincos": [
+    0.5160623910158528,
+    -0.8565509959010036
+   ]
+  },
+  {
+   "id": "2018-08-13",
+   "title": "Kerala floods",
+   "desc": "Extreme monsoon rain over the Western Ghats",
+   "date": "2018-08-13",
+   "doy": 224,
+   "doy_sincos": [
+    -0.655156357209085,
+    -0.7554933140726804
+   ]
+  },
+  {
+   "id": "2021-07-20",
+   "title": "Peak monsoon (Konkan floods)",
+   "desc": "Active monsoon with very heavy rain on the west coast",
+   "date": "2021-07-20",
+   "doy": 200,
+   "doy_sincos": [
+    -0.2967128192734901,
+    -0.9549667548552553
+   ]
+  },
+  {
+   "id": "2021-01-18",
+   "title": "Winter western disturbance",
+   "desc": "Mid-latitude trough bringing rain and snow to the north",
+   "date": "2021-01-18",
+   "doy": 17,
+   "doy_sincos": [
+    0.288482432880609,
+    0.9574851883550393
+   ]
+  },
+  {
+   "id": "2021-10-15",
+   "title": "Monsoon withdrawal",
+   "desc": "Retreating monsoon, northeast monsoon setting in",
+   "date": "2021-10-15",
+   "doy": 287,
+   "doy_sincos": [
+    -0.9741004551724206,
+    0.22611568550828803
+   ]
+  }
+ ]
+}
