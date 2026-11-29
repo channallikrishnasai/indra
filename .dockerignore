@@ -1,0 +1,11 @@
+.git
+data/
+dashboard/
+docs/
+brief/
+private/
+tests/
+tools/
+verify-round1-evidence/
+*.log
+__pycache__/
