@@ -6,7 +6,8 @@ import { generateAlerts, diffAlerts, ADVICE, SEVERITIES } from './alerts.js';
 import { loadStates, stateAt, stateStats, stateFeature, stateMask, bboxOf } from './state.js';
 
 // ?api=http://host:port overrides; 127.0.0.1 avoids Windows' slow IPv6-first "localhost" lookup
-const API = new URLSearchParams(location.search).get('api') || `http://${!location.hostname || location.hostname === 'localhost' ? '127.0.0.1' : location.hostname}:8000`;
+// VITE_API (set at build time on Vercel) names the hosted engine; ?api= still overrides everything
+const API = new URLSearchParams(location.search).get('api') || import.meta.env.VITE_API || `http://${!location.hostname || location.hostname === 'localhost' ? '127.0.0.1' : location.hostname}:8000`;
 // dashboard-only data helper (tools/window_server.py) for custom start dates; ?data=http://host:port overrides
 const DATA_API = new URLSearchParams(location.search).get('data') || 'http://127.0.0.1:8100';
 const STEPS = 10, DAY = 6 * CELLS, STD = [13.46, 7.55, 2.9, 2.43, 619, 20.49];
