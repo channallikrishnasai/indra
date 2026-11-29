@@ -4,6 +4,7 @@ import { Map2D, CITIES } from './map2d.js';
 import { impacts, landMeanSeries, propagation } from './impact.js';
 import { generateAlerts, diffAlerts, ADVICE, SEVERITIES } from './alerts.js';
 import { loadStates, stateAt, stateStats, stateFeature, stateMask, bboxOf } from './state.js';
+import { browserPost } from './model/api.js';
 
 // ?api=http://host:port overrides; 127.0.0.1 avoids Windows' slow IPv6-first "localhost" lookup
 // VITE_API (set at build time on Vercel) names the hosted engine; ?api= still overrides everything
@@ -25,6 +26,8 @@ const S = {
 
 // ---------------------------------------------------------------- API
 async function post(path, body) {
+  // VITE_ENGINE=browser: the engine runs in this page (dashboard/src/model), no server needed
+  if (import.meta.env.VITE_ENGINE === 'browser') return browserPost(path, body);
   const r = await fetch(API + path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body ?? {}) });
   if (!r.ok) throw new Error(`${path} ${r.status}: ${(await r.text()).slice(0, 160)}`);
   return r.json();

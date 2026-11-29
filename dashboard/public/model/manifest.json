@@ -1,0 +1,303 @@
+{
+ "indra.mean": {
+  "offset": 0,
+  "shape": [
+   1,
+   6,
+   1,
+   1
+  ]
+ },
+ "indra.std": {
+  "offset": 6,
+  "shape": [
+   1,
+   6,
+   1,
+   1
+  ]
+ },
+ "indra.static": {
+  "offset": 12,
+  "shape": [
+   1,
+   2,
+   32,
+   36
+  ]
+ },
+ "indra.clim": {
+  "offset": 2316,
+  "shape": [
+   366,
+   6,
+   32,
+   36
+  ]
+ },
+ "indra.latlon": {
+  "offset": 2532108,
+  "shape": [
+   1,
+   2,
+   32,
+   36
+  ]
+ },
+ "indra.net.stem.weight": {
+  "offset": 2534412,
+  "shape": [
+   96,
+   30,
+   3,
+   3
+  ]
+ },
+ "indra.net.stem.bias": {
+  "offset": 2560332,
+  "shape": [
+   96
+  ]
+ },
+ "indra.net.blocks.0.c1.weight": {
+  "offset": 2560428,
+  "shape": [
+   96,
+   96,
+   3,
+   3
+  ]
+ },
+ "indra.net.blocks.0.c1.bias": {
+  "offset": 2643372,
+  "shape": [
+   96
+  ]
+ },
+ "indra.net.blocks.0.c2.weight": {
+  "offset": 2643468,
+  "shape": [
+   96,
+   96,
+   3,
+   3
+  ]
+ },
+ "indra.net.blocks.0.c2.bias": {
+  "offset": 2726412,
+  "shape": [
+   96
+  ]
+ },
+ "indra.net.blocks.0.n.weight": {
+  "offset": 2726508,
+  "shape": [
+   96
+  ]
+ },
+ "indra.net.blocks.0.n.bias": {
+  "offset": 2726604,
+  "shape": [
+   96
+  ]
+ },
+ "indra.net.blocks.1.c1.weight": {
+  "offset": 2726700,
+  "shape": [
+   96,
+   96,
+   3,
+   3
+  ]
+ },
+ "indra.net.blocks.1.c1.bias": {
+  "offset": 2809644,
+  "shape": [
+   96
+  ]
+ },
+ "indra.net.blocks.1.c2.weight": {
+  "offset": 2809740,
+  "shape": [
+   96,
+   96,
+   3,
+   3
+  ]
+ },
+ "indra.net.blocks.1.c2.bias": {
+  "offset": 2892684,
+  "shape": [
+   96
+  ]
+ },
+ "indra.net.blocks.1.n.weight": {
+  "offset": 2892780,
+  "shape": [
+   96
+  ]
+ },
+ "indra.net.blocks.1.n.bias": {
+  "offset": 2892876,
+  "shape": [
+   96
+  ]
+ },
+ "indra.net.blocks.2.c1.weight": {
+  "offset": 2892972,
+  "shape": [
+   96,
+   96,
+   3,
+   3
+  ]
+ },
+ "indra.net.blocks.2.c1.bias": {
+  "offset": 2975916,
+  "shape": [
+   96
+  ]
+ },
+ "indra.net.blocks.2.c2.weight": {
+  "offset": 2976012,
+  "shape": [
+   96,
+   96,
+   3,
+   3
+  ]
+ },
+ "indra.net.blocks.2.c2.bias": {
+  "offset": 3058956,
+  "shape": [
+   96
+  ]
+ },
+ "indra.net.blocks.2.n.weight": {
+  "offset": 3059052,
+  "shape": [
+   96
+  ]
+ },
+ "indra.net.blocks.2.n.bias": {
+  "offset": 3059148,
+  "shape": [
+   96
+  ]
+ },
+ "indra.net.head.1.weight": {
+  "offset": 3059244,
+  "shape": [
+   96,
+   96,
+   1,
+   1
+  ]
+ },
+ "indra.net.head.1.bias": {
+  "offset": 3068460,
+  "shape": [
+   96
+  ]
+ },
+ "indra.net.head.3.weight": {
+  "offset": 3068556,
+  "shape": [
+   6,
+   96,
+   1,
+   1
+  ]
+ },
+ "indra.net.head.3.bias": {
+  "offset": 3069132,
+  "shape": [
+   6
+  ]
+ },
+ "alpha": {
+  "offset": 3069138,
+  "shape": [
+   14,
+   6
+  ]
+ },
+ "alpha_tp": {
+  "offset": 3069222,
+  "shape": [
+   14
+  ]
+ },
+ "clim_tp": {
+  "offset": 3069236,
+  "shape": [
+   366,
+   32,
+   36
+  ]
+ },
+ "qmap_pred": {
+  "offset": 3490868,
+  "shape": [
+   10,
+   201
+  ]
+ },
+ "qmap_obs": {
+  "offset": 3492878,
+  "shape": [
+   10,
+   201
+  ]
+ },
+ "risk.c1.weight": {
+  "offset": 3494888,
+  "shape": [
+   48,
+   17,
+   3,
+   3
+  ]
+ },
+ "risk.c1.bias": {
+  "offset": 3502232,
+  "shape": [
+   48
+  ]
+ },
+ "risk.c2.weight": {
+  "offset": 3502280,
+  "shape": [
+   48,
+   48,
+   3,
+   3
+  ]
+ },
+ "risk.c2.bias": {
+  "offset": 3523016,
+  "shape": [
+   48
+  ]
+ },
+ "risk.out.weight": {
+  "offset": 3523064,
+  "shape": [
+   2,
+   48,
+   1,
+   1
+  ]
+ },
+ "risk.out.bias": {
+  "offset": 3523160,
+  "shape": [
+   2
+  ]
+ },
+ "_meta": {
+  "qmix": 0.5,
+  "width": 96,
+  "total_floats": 3523162
+ }
+}
